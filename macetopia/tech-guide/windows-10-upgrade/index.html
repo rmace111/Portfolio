@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="A practical Windows 10 upgrade decision guide: check Windows 11 compatibility, understand consumer versus commercial ESU, protect backups and choose a safe next step.">
+<title>Windows 10 Upgrade Decision Center | Macetopia Tech Guide</title>
+<link rel="canonical" href="https://rmace111.github.io/Portfolio/macetopia/tech-guide/windows-10-upgrade/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Macetopia LLC">
+<meta property="og:title" content="Windows 10 Upgrade Decision Center | Macetopia Tech Guide">
+<meta property="og:description" content="Windows 10 support ended. Check Windows 11 eligibility, understand ESU, and plan a backup-first transition without risky shortcuts.">
+<meta property="og:url" content="https://rmace111.github.io/Portfolio/macetopia/tech-guide/windows-10-upgrade/">
+<meta property="og:image" content="https://rmace111.github.io/Portfolio/macetopia/assets/social/tech-guide-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#07111d;--panel:#0c1e31;--text:#f3f8fc;--muted:#bfd1e0;--accent:#8fe3ff;--line:#285473;--gold:#f2c970}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Segoe UI",Arial,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1060px,92vw);margin:auto}.skip{position:absolute;left:12px;top:-100px;padding:10px 18px;background:#fff;color:#07111d;z-index:9}.skip:focus{top:10px}
+header{padding:24px 0 58px;background:radial-gradient(circle at 85% 20%,#16415d,transparent 35%),linear-gradient(150deg,#06111d,#0b2840);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}nav a{text-decoration:none;font-weight:700}.brand{font-weight:850;color:#fff}.brand span{display:inline-grid;place-items:center;background:#164364;color:var(--accent);border-radius:9px;width:40px;height:40px;margin-right:10px}
+nav .links{display:flex;flex-wrap:wrap;gap:20px}.eyebrow{margin:38px 0 8px;color:var(--accent);font-size:.84rem;letter-spacing:.13em;font-weight:800}
+h1{font-size:clamp(2.35rem,5vw,4.5rem);line-height:1.06;letter-spacing:-.04em;max-width:830px;margin:12px 0 20px}
+h2{font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.17;margin:0 0 14px}
+h3{font-size:1.17rem;margin:0 0 8px}.lead{font-size:1.24rem;max-width:790px;color:var(--muted)}
+.section{padding:55px 0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card,form,details,.result{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p,details p,.note{color:var(--muted)}.warning{border-left:5px solid var(--gold);padding:18px 22px;background:#1b2937;border-radius:8px;max-width:920px}
+.badge{display:inline-block;background:#123c57;color:var(--accent);border-radius:9px;padding:4px 10px;font-size:.81rem;font-weight:800}
+form{max-width:800px}fieldset{border:0;margin:0;padding:0}label{display:block;font-weight:700;margin:18px 0 7px}
+select{display:block;width:100%;min-height:48px;background:#102c44;color:#fff;border:1px solid #729abb;border-radius:8px;padding:9px 12px;font:inherit}
+label.check{display:flex;align-items:flex-start;gap:10px;font-weight:500}label.check input{height:22px;width:22px;flex:none;margin-top:5px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#07111d;border:0;border-radius:10px;min-height:48px;padding:12px 20px;font:800 1rem "Segoe UI",Arial,sans-serif;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:#fff}button:disabled{opacity:.7}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.result{margin-top:20px;border-color:#73cfae}.result[hidden]{display:none}.result h3{color:#a0f3c6}.result p{margin:0 0 12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}details{padding:0 18px}details+details{margin-top:10px}summary{padding:18px 0;cursor:pointer;font-weight:800}details p{margin-top:0}
+footer{border-top:1px solid var(--line);padding:30px 0;background:#050d16;color:var(--muted)}footer a{margin-right:17px}
+@media(max-width:720px){.cards,.grid2{grid-template-columns:1fr}.section{padding:40px 0}nav .links{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap">
+<nav aria-label="Primary"><a class="brand" href="https://rmace111.github.io/Portfolio/macetopia/"><span aria-hidden="true">M</span>Macetopia LLC</a><div class="links"><a href="https://rmace111.github.io/Portfolio/macetopia/tech-guide/">Tech Guide</a><a href="https://rmace111.github.io/Portfolio/remote-pc-rescue/">PC Rescue</a><a href="https://rmace111.github.io/Portfolio/macetopia/">Company Home</a></div></nav>
+<p class="eyebrow">MACETOPIA TECH GUIDE · FREE EDUCATION</p>
+<h1>Windows 10 Upgrade Decision Center</h1>
+<p class="lead">Should you move to Windows 11, seek Extended Security Updates, or plan a replacement? Check the evidence first. No purchase, account sign-in, or hardware scan is required for this guide.</p>
+<p class="note">Information checked December 14, 2026 against Microsoft support documentation. Policies and eligibility can change.</p>
+</div></header>
+<main id="main">
+<section class="section wrap" aria-labelledby="status-heading">
+<span class="badge">CURRENT SUPPORT STATUS</span>
+<h2 id="status-heading">Windows 10 standard support has ended</h2>
+<p>For standard Windows 10, Microsoft's free general support and security updates ended <strong>October 14, 2025</strong>. A PC may still start and run applications, but that does not make an unpatched installation secure. <a href="https://www.microsoft.com/en-us/windows/end-of-support" target="_blank" rel="noopener noreferrer">Microsoft: end-of-support explanation</a>.</p>
+<div class="warning" role="note"><strong>Do not bypass requirements or rush an upgrade on an unstable machine.</strong> If a disk clicks, files vanish, a battery swells, a computer overheats, or a backup fails, address safety and data protection first. Never share passwords or recovery codes with an online compatibility checker.</div>
+</section>
+<section class="section wrap" aria-labelledby="options-heading">
+<h2 id="options-heading">Three responsible paths</h2>
+<div class="cards">
+<article class="card"><span class="badge">PATH A</span><h3>Upgrade a supported PC</h3><p>Use Microsoft's <a href="https://support.microsoft.com/en-gb/windows/experience/compatibility/how-to-use-the-pc-health-check-app" target="_blank" rel="noopener noreferrer">PC Health Check</a> and Windows Update. Take a verified file backup first; check printer, critical application, accessibility and device-driver compatibility.</p></article>
+<article class="card"><span class="badge">PATH B</span><h3>Use eligible Windows 10 ESU temporarily</h3><p>For eligible <strong>personal-use</strong> Windows 10 22H2 devices, Consumer ESU supplies critical and important security fixes until <strong>October 12, 2027</strong>. It does not add features or ordinary support; eligibility must be checked on-device.</p></article>
+<article class="card"><span class="badge">PATH C</span><h3>Plan a replacement or managed migration</h3><p>If Windows 11 is not supported or a business manages the PC, do not force an unsupported upgrade. Compare replacement costs, application needs, backup restoration and the separately licensed commercial ESU route.</p></article>
+</div>
+</section>
+<section class="section wrap" id="decision" aria-labelledby="decision-heading">
+<h2 id="decision-heading">Choose your next step</h2>
+<p class="note">This private, browser-only decision helper does not inspect your PC, save your answers or determine official Microsoft eligibility.</p>
+<form id="decision-form">
+<fieldset>
+<legend>Decision questions</legend>
+<label for="use">1. How is this Windows 10 device used?</label>
+<select id="use" name="use" required><option value="">Select one</option><option value="personal">Personal / household use</option><option value="business">Business-managed, domain/MDM or organizational use</option><option value="unsure">Not sure</option></select>
+<label for="compatible">2. What does Microsoft's PC Health Check say about Windows 11?</label>
+<select id="compatible" name="compatible" required><option value="">Select one</option><option value="yes">Eligible</option><option value="no">Not eligible</option><option value="unsure">Not checked / result unclear</option></select>
+<label for="esu">3. Does Windows Update show Consumer ESU enrollment complete?</label>
+<select id="esu" name="esu" required><option value="">Select one</option><option value="enrolled">Yes, enrolled</option><option value="not">No / no enrollment shown</option><option value="unsure">Unknown / not applicable</option></select>
+<label class="check" for="backup"><input id="backup" name="backup" type="checkbox"> I have independently verified a restorable backup of important files.</label>
+</fieldset>
+<div class="actions"><button type="submit">Show my decision path</button><button type="reset">Clear answers</button></div>
+<div id="result" class="result" role="status" aria-live="polite" tabindex="-1" hidden><h3 id="result-title"></h3><p id="result-copy"></p><p id="result-backup"></p></div>
+</form>
+</section>
+<section class="section wrap" aria-labelledby="eligibility-heading">
+<h2 id="eligibility-heading">What the eligibility rules actually say</h2>
+<div class="grid2">
+<div class="card"><h3>Windows 11 requirements</h3><p>At minimum: an approved compatible processor (64-bit, 1 GHz+, two or more cores), 4 GB RAM, a 64 GB+ storage device, UEFI with Secure Boot capability, TPM 2.0, DirectX 12/WDDM 2.0 graphics and compatible display. Meeting only the memory/storage limits is insufficient. <a href="https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements" target="_blank" rel="noopener noreferrer">Microsoft's full requirements</a>.</p></div>
+<div class="card"><h3>Consumer ESU is not business ESU</h3><p>Consumer ESU generally requires an eligible, updated Windows 10 22H2 Home/Pro-family personal device, the current licensing preparation package, an administrator Microsoft account and enrollment via Windows Update. Managed commercial, domain-joined or MDM-enrolled devices require the separately governed organizational path. <a href="https://www.microsoft.com/en-us/windows/extended-security-updates" target="_blank" rel="noopener noreferrer">Consumer ESU details</a>; <a href="https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates" target="_blank" rel="noopener noreferrer">commercial ESU guidance</a>.</p></div>
+</div>
+<p>Microsoft currently lists consumer ESU paths of no additional charge when syncing PC settings, 1,000 Microsoft Rewards points, or a one-time US $30 payment plus applicable tax, where offered. Availability, country terms, prerequisites and displayed options are determined by Microsoft; <strong>Macetopia does not sell or enroll ESU licenses</strong>. The Consumer ESU program ends October 12, 2027 regardless of when enrollment occurs. <a href="https://www.microsoft.com/en-us/windows/extended-security-updates" target="_blank" rel="noopener noreferrer">Verify current prices and prerequisites with Microsoft</a>.</p>
+<p>Specialized Windows 10 LTSC/LTSB editions have separate lifecycles; do not apply the standard 22H2 or Consumer ESU timeline automatically. Ask your organization's administrator or check Microsoft's lifecycle documentation.</p>
+</section>
+<section class="section wrap" aria-labelledby="steps-heading">
+<h2 id="steps-heading">Before any upgrade or replacement</h2>
+<ol>
+<li><strong>Inventory:</strong> note the Windows version (<code>winver</code>), device model, CPU, RAM, storage, important apps and connected peripherals. Do not post private identifiers or passwords.</li>
+<li><strong>Verify eligibility:</strong> run Microsoft's PC Health Check and confirm readiness in Windows Update. A compatible device can still have a temporary safeguard hold; do not bypass it.</li>
+<li><strong>Protect files:</strong> back up to a separate destination, open sample restored files and verify access to recovery/install media before irreversible changes.</li>
+<li><strong>Choose a supported path:</strong> upgrade only after compatibility confirmation; use correctly enrolled ESU as a temporary bridge where eligible; otherwise plan replacement or obtain organizational IT help.</li>
+</ol>
+<div class="actions"><a class="btn" href="https://rmace111.github.io/Portfolio/remote-pc-rescue/">Discuss a PC upgrade with Remote PC Rescue</a></div>
+<p class="note">Richard's Remote PC Rescue offers an introductory remote Windows troubleshooting session at $25 for up to 45 minutes of effort. Consultation is optional and does not include a Windows license, ESU enrollment, guaranteed upgrade or guaranteed repair. This page is independent of Microsoft.</p>
+</section>
+<section class="section wrap" aria-labelledby="source-heading">
+<h2 id="source-heading">Official Microsoft source references</h2>
+<ul>
+<li><a href="https://www.microsoft.com/en-us/windows/end-of-support">Windows 10 end of support</a></li>
+<li><a href="https://www.microsoft.com/en-us/windows/extended-security-updates">Consumer Extended Security Updates, prerequisites and end date</a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-system-requirements">Windows 11 minimum system requirements</a></li>
+<li><a href="https://support.microsoft.com/en-gb/windows/experience/compatibility/how-to-use-the-pc-health-check-app">How to use PC Health Check</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/whats-new/enable-extended-security-updates">Commercial Extended Security Updates</a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/deployment/install-upgrade/ways-to-install-windows-11">Ways to install Windows 11 and upgrade safeguard holds</a></li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap"><strong>Macetopia LLC · Macetopia Tech Guide</strong><p>Original educational guide, not an automated compatibility diagnosis. No tracking, form submission, sales processing or third-party scripts. External Microsoft and service destinations have their own privacy policies.</p><a href="https://rmace111.github.io/Portfolio/macetopia/tech-guide/">Back to Tech Guide</a><a href="https://rmace111.github.io/Portfolio/remote-pc-rescue/">PC Rescue</a><a href="https://rmace111.github.io/Portfolio/macetopia/">Macetopia LLC</a><a href="mailto:macetopiallc@gmail.com?subject=Windows%2010%20Upgrade%20Question">Contact</a></div></footer>
+<script>
+(() => {
+'use strict';
+const form=document.getElementById('decision-form'),result=document.getElementById('result');
+const title=document.getElementById('result-title'),copy=document.getElementById('result-copy'),backup=document.getElementById('result-backup');
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ const use=document.getElementById('use').value;
+ const compatible=document.getElementById('compatible').value;
+ const esu=document.getElementById('esu').value;
+ if(!use||!compatible||!esu){return;}
+ let heading,advice;
+ if(use==='business'){
+  heading='Use your organization\'s supported migration or commercial ESU process';
+  advice='Consumer ESU is not the right assumption for managed business devices. Ask the system administrator to verify licensing, management, applications and commercial ESU eligibility. Avoid installing an unsupported Windows 11 build.';
+ } else if(use==='unsure'){
+  heading='Confirm who manages this PC before choosing ESU';
+  advice='Check whether the device is personal or controlled by an employer, school, domain or device-management system. Consumer and commercial ESU have different rules. Ask an administrator if unsure.';
+ } else if(compatible==='yes'){
+  heading='Plan a supported Windows 11 transition';
+  advice='Check Windows Update for an official upgrade offer and any safeguard hold, verify essential apps and peripherals, then schedule a backup-first upgrade. You need not buy a new PC solely because Windows 10 support ended if this device is compatible.';
+ } else if(compatible==='no'){
+  heading='Use an eligible transition plan, not an unsupported install';
+  advice=esu==='enrolled'
+   ? 'Your reported Consumer ESU enrollment can provide critical and important security updates through October 12, 2027, subject to actual device licensing and updates. Plan compatible replacement or supported migration before coverage expires.'
+   : 'Check whether this personal Windows 10 22H2 device qualifies for Consumer ESU while you plan a compatible replacement. Verify Windows Update enrollment and Microsoft account requirements; do not assume ESU is active unless confirmed.';
+ } else {
+  heading='Get an official compatibility result first';
+  advice='Run Microsoft PC Health Check and review Windows Update. Do not guess compatibility from processor speed, RAM or storage alone. Use the result to decide whether to upgrade, check personal-use ESU or plan replacement.';
+ }
+ title.textContent=heading;copy.textContent=advice;
+ backup.textContent=document.getElementById('backup').checked
+  ? 'Backup checkpoint: you report a verified backup. Confirm that essential files and recovery information are accessible before any upgrade.'
+  : 'Backup checkpoint: do not begin a major upgrade, reinstall or storage replacement until you have created and tested a separate backup of important files.';
+ result.hidden=false;result.focus();
+});
+form.addEventListener('reset',()=>{result.hidden=true;title.textContent='';copy.textContent='';backup.textContent='';});
+})();
+</script>
+</body>
+</html>
