@@ -1,0 +1,15 @@
+/* Optional Macetopia analytics preferences; no third-party CSS/fonts. */
+#mt-analytics-consent{box-sizing:border-box;position:fixed;bottom:12px;left:12px;z-index:2147482000;max-width:min(480px,calc(100vw - 24px));padding:10px 14px;background:#10283d;color:#f4f9fc;border:1px solid #7ba6c0;border-radius:12px;box-shadow:0 6px 24px #0009;font:15px/1.45 system-ui,Arial,sans-serif}
+#mt-analytics-consent *{box-sizing:border-box}
+#mt-analytics-consent p{margin:4px 0 8px;color:#f4f9fc}
+#mt-analytics-consent .mt-consent-status{font-size:13px;color:#dae9f2}
+#mt-analytics-consent a{display:inline-block;color:#9ce7ff;text-decoration:underline;min-height:24px}
+#mt-analytics-consent .mt-consent-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#mt-analytics-consent button{border:2px solid #9ce7ff;border-radius:7px;background:#9ce7ff;color:#07111d;padding:8px 12px;min-height:44px;font:700 14px/1.3 system-ui,Arial,sans-serif;cursor:pointer}
+#mt-analytics-consent button:hover{background:#fff}
+#mt-analytics-consent button:focus-visible,#mt-analytics-consent a:focus-visible{outline:3px solid #f2c970;outline-offset:3px}
+#mt-analytics-consent [hidden]{display:none!important}
+#mt-analytics-consent:not(.mt-consent-expanded){max-width:min(230px,calc(100vw - 24px));padding:6px 9px}
+#mt-analytics-consent:not(.mt-consent-expanded) .mt-consent-status{font-size:12px;margin:3px 0}
+@media(max-width:480px){#mt-analytics-consent{left:6px;right:6px;bottom:6px;max-width:calc(100vw - 12px);font-size:14px}}
+@media(prefers-reduced-motion:reduce){#mt-analytics-consent *{transition:none!important;animation:none!important}}
